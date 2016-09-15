@@ -1,5 +1,12 @@
 Lab3 Results:
 
+WireFrame design for login page:
+
+![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab3/Documentation/wireframes_loginpage.png)
+
+WireFrame design for main page:
+![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab3/Documentation/wireframes_mainpage.png)
+
 logging in using facebook Api authentication 
 
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab3/Documentation/login_page.png)
