@@ -15,3 +15,5 @@ Top 10 results will be shown next below to page after clicking [Find it!] button
 
 on clicking logout button you will be logged out from website as well-as facebook session also.
 
+JSlint validations shown below.2 warmimgs shown which can be negotiated.
+![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab3/Documentation/JSlint%20validation.png)
