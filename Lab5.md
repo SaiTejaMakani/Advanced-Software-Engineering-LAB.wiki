@@ -17,8 +17,10 @@
 
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/SignUp_web.PNG)
 
+Home screen part1
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/Home1_web.PNG)
 
+Home Screen part2
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/Home2_web.PNG)
 
 ## **Mobile View:**
