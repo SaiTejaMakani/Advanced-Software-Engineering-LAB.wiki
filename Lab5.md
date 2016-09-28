@@ -36,9 +36,11 @@ Home Screen part2
 
 https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/Record_20160928115901_lab5.m4a
 
-**API sources are listed down below:**
+## **API sources are listed down below:** ##
 http://www.sumopaint.com/api/embed/
+
 http://www.sumopaint.com/api/setup/
+
 http://www.sumopaint.com/api/example/
 
 https://developers.google.com/web/updates/2014/01/Web-apps-that-talk-Introduction-to-the-Speech-Synthesis-API?hl=en
