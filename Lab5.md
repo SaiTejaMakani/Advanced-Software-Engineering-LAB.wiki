@@ -10,7 +10,7 @@
 
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/HomePage_wireframes.PNG)
 
-### **Web View:**
+## **Web View:**
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/mainpage_web.PNG)
 
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/loginpage_web.PNG)
@@ -21,7 +21,7 @@
 
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/Home2_web.PNG)
 
-**Mobile View:**
+## **Mobile View:**
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/mainpage_mobile.PNG)
 
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/SignUp_mobile.PNG)
@@ -30,7 +30,7 @@
 
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/Home1_mobile.PNG)
 
-**Voice recorded through text to speech API is attached below:**
+## **Voice recorded through text to speech API is attached below:**
 
 https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/Record_20160928115901_lab5.m4a
 
