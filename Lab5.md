@@ -1,6 +1,6 @@
-**Lab5 Results:**source code and documentation materials are pushed to github. Below attached the screen shots of Lab5.
+# **Lab5 Results:**source code and documentation materials are pushed to github. Below attached the screen shots of Lab5.
 
-**Wire Frames:**
+## **Wire Frames:**
 
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/mainpage_wireframes.PNG)
 
@@ -10,7 +10,7 @@
 
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/HomePage_wireframes.PNG)
 
-**Web View:**
+### **Web View:**
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/mainpage_web.PNG)
 
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/loginpage_web.PNG)
