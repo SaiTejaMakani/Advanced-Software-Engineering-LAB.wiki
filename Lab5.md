@@ -6,3 +6,21 @@ Lab5 Results:
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/Registerpage_wireframes.PNG)
 
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/HomePage_wireframes.PNG)
+
+![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/mainpage_web.PNG)
+
+![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/loginpage_web.PNG)
+
+![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/SignUp_web.PNG)
+
+![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/Home1_web.PNG)
+
+![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/Home2_web.PNG)
+
+![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/mainpage_mobile.PNG)
+
+![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/SignUp_mobile.PNG)
+
+![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/registerpage_mobile.PNG)
+
+![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab5/Documentation/Home1_mobile.PNG)
