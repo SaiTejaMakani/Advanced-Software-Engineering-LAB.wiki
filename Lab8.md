@@ -2,7 +2,7 @@ Lab8 Results:
 
 Source Code is pushed to github and screen shots are pushed to documentation folder in git hub.
 
-Below is the json outout from our RESTservice.whixh gives back the Quiz data on submission.
+Below is the json outout from our RESTservice.which gives back the Quiz data on submission.
 
 ![](https://github.com/SaiTejaMakani/Advanced-Software-Engineering-LAB/blob/master/Lab8/Documentation/JSon%20out%20put.PNG)
 
